@@ -11,7 +11,7 @@ The final agent uses **minimax with alpha-beta pruning and iterative deepening**
 - Completing 1, 2 or 3 regions (row, column, block) in one move scores **1, 3 or 7 points**. The highest total wins.
 - Each move must be found within a fixed time limit, so agents propose their best move so far and keep improving it.
 
-### Tools & Technologies:
+### Tools & technologies
 - Python 3.10+ (standard library only)
 - Minimax with alpha-beta pruning
 - Iterative deepening (anytime search)
@@ -19,7 +19,7 @@ The final agent uses **minimax with alpha-beta pruning and iterative deepening**
 - Constraint propagation
 - Git
 
-### Key Features:
+### Key features
 - **Anytime search:** iterative deepening proposes a move immediately and replaces it with a better one at each deeper search, so the agent always has an answer when time runs out
 - **Move ordering:** moves that complete regions are searched first, then moves closer to the centre, which makes alpha-beta prune far more of the tree
 - **Evaluation function:** combines the score difference with the number of almost-complete regions, the points available on the next move, and mobility (the number of legal moves left)
@@ -36,7 +36,7 @@ The final agent uses **minimax with alpha-beta pruning and iterative deepening**
 
 [`team32_A1`](team32_A1/) is the first assignment's agent, which introduced the alpha-beta search the later versions build on.
 
-### Running it:
+### Running it
 ```bash
 # one game against the greedy baseline on an empty 9x9 board, 1 second per move
 python simulate_game.py --first team32_A2 --second greedy_player --board boards/empty-3x3.txt --time 1
@@ -46,8 +46,8 @@ python play_match.py team32_A2 greedy_player --count 10 --board boards/empty-2x3
 ```
 The included `bin/solve_sudoku` binary (used by the framework to detect taboo moves) is built for macOS. The full framework documentation is in [`README.txt`](README.txt).
 
-### Outcome:
+### Outcome
 A working competitive sudoku agent that beats the course baselines by combining a well-pruned, anytime search with an evaluation that values both points and position, chosen after building and comparing five different approaches.
 
-### Team:
+### Team
 Team 32: [Sibi Karthik C V](https://github.com/sibi15) and [sujitha3924](https://github.com/sujitha3924). The game framework, baseline players and solver are provided by the course and released under the GPL-3.0 licence.
