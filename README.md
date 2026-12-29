@@ -50,4 +50,4 @@ The included `bin/solve_sudoku` binary (used by the framework to detect taboo mo
 A working competitive sudoku agent that beats the course baselines by combining a well-pruned, anytime search with an evaluation that values both points and position, chosen after building and comparing five different approaches.
 
 ### Team
-Team 32: [Sibi Karthik C V](https://github.com/sibi15) and [sujitha3924](https://github.com/sujitha3924). The game framework, baseline players and solver are provided by the course and released under the GPL-3.0 licence.
+Team 32, three members: [Sibi Karthik C V](https://github.com/sibi15), [sujitha3924](https://github.com/sujitha3924) and Shruti. The game framework, baseline players and solver are provided by the course and released under the GPL-3.0 licence.
